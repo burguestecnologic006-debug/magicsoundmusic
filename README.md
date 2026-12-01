@@ -28,7 +28,7 @@ En `index.html`, cambia `content="assets/img/compartir.jpg"` por la dirección c
 
 ## Agregar un proyecto
 
-En `index.html`, copia un bloque `<article class="release">` completo y cambia título, artista, datos, portada y los dos enlaces. Usa un `id` nuevo en el reproductor (`player-3`) y el mismo valor en `aria-controls`. El enlace del reproductor lleva `/embed/` antes de `album` o `track`. Las portadas se cargan desde `i.scdn.co`.
+En `index.html`, copia un bloque `<article class="release">` completo y cambia título, artista, datos, portada y los dos enlaces. Usa un `id` nuevo en el reproductor (`player-5`) y el mismo valor en `aria-controls`. El enlace del reproductor lleva `/embed/` antes de `album` o `track`. Las portadas se cargan desde `i.scdn.co`.
 
 ## Cambios frecuentes (en `js/main.js`)
 
